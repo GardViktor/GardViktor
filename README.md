@@ -1,39 +1,85 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:e5289e,100:f05138"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=160&color=0:e5289e,100:f05138&text=Edgard%20Victor&fontColor=ffffff&fontSize=52&fontAlignY=42&desc=Backend%20Java%20Developer%20%C2%B7%20Spring%20Boot%20%C2%B7%20AI-powered%20APIs&descAlignY=68&descSize=18" alt="Edgard Victor — Backend Java Developer"/>
 
-<div align="center" width="100%">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=E5289E&background=6A5BFF00&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub%21;I'm+Edgard+Victor;Backend+Java+Developer;Spring+Boot+%26+Cloud+Solutions" alt="Typing SVG" />
-  </a>
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edgardvictorcf)
+[![Email](https://img.shields.io/badge/Email-e5289e?style=flat-square&logo=gmail&logoColor=white)](mailto:edgardvictorlol@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1312783706007670844)
+![Location](https://img.shields.io/badge/Brazil-Remote%20friendly-f05138?style=flat-square)
+
 </div>
 
-# 💫 About Me:
+> [!TIP]
+> **Open to Backend Java Developer (Junior) roles.** Remote or hybrid, in Brazil or abroad.
 
-Backend developer transitioning into **Java Development**, backed by a
-non-traditional path: 3 years in finance (accounts payable & tax audits) →
-IT Support Analyst at a multinational (infrastructure, systems, tickets) →
-now building software.
+## 👋 About me
 
-That journey gave me a 360° view of how corporate systems actually run —
-from the business logic behind them to the infrastructure and security
-that keep them online.
+I build **backend systems with Java and Spring Boot**, and I came to code from the business side:
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/1312783706007670844) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/edgardvictorcf) 
+**Finance** (3 yrs · accounts payable & tax audits) → **IT Support** (multinational · infrastructure, systems, tickets) → **Backend Development**
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+That path is my edge. I understand the **business rules** a system has to enforce, because I used to apply them by hand, and I understand the **infrastructure** that keeps it running, because I used to support it.
 
-# 📊 GitHub Stats:
-![](https://github-stats-extended.vercel.app/api?username=GardViktor&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=GardViktor&theme=neon&hide_border=false)<br/>
-![](https://github-stats-extended.vercel.app/api/top-langs/?username=GardViktor&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🚀 Featured projects
 
----
+| Project | What it is | Built with |
+|---|---|---|
+| 🃏 **[op-tcg-ai](https://github.com/GardViktor/op-tcg-ai)** | API that imports One Piece TCG cards from a public API, stores them and uses **Google Gemini** to analyze the card database. | Java 26 · Spring Boot 4 · WebClient · JPA · Flyway · OpenAPI |
+| 📚 **[parafrase-me](https://github.com/GardViktor/parafrase-me)** | Study-notes manager: notes linked to the books they came from and to practice exercises, with cascade rules and a server-side UI. | Java 26 · Spring Boot 4 · JPA · Flyway · Thymeleaf · OpenAPI |
+| 📸 **[polaroid-app](https://github.com/GardViktor/polaroid-app)** | Android app that tracks Instax Mini film prices across stores (HTML and JSON-LD scrapers, unit-tested) and calculates cost and profit per photo. | Kotlin · Jetpack Compose · Room · MVVM |
 
-<p align="center">
-  <img src="https://media.tenor.com/VjRFkSkvmQ8AAAAi/okegom-kcalb.gif" alt="Okegom Kcalb GIF">
+<details>
+<summary><b>🧩 How op-tcg-ai is built</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    C[Client / Swagger UI] --> API[Spring Boot REST API]
+    API --> S[Service layer]
+    S -->|WebClient| EXT[(OPTCG public API)]
+    S -->|WebClient| AI[Google Gemini]
+    S --> R[JPA repositories]
+    R --> DB[(Database + Flyway migrations)]
+```
+
+Layered architecture (Controller → Service → Repository) with DTOs and mappers, reactive HTTP clients for external APIs, versioned schema migrations and feature branches merged through pull requests.
+
+</details>
+
+## 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,androidstudio,docker,git,github,githubactions,idea&theme=dark" alt="Java, Spring, Kotlin, Android Studio, Docker, Git, GitHub, GitHub Actions, IntelliJ IDEA"/>
 </p>
 
----
+- **Backend:** Java 26, Spring Boot 4 (Web MVC, WebFlux/WebClient, Data JPA), Hibernate, Lombok
+- **Data:** SQL, H2, Flyway migrations
+- **APIs:** REST, OpenAPI/Swagger, external API integration, LLM integration (Gemini)
+- **Workflow:** Git, feature branches and pull requests, Conventional Commits, GitHub Actions, Docker
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:f05138,100:e5289e&section=footer"/>
+## ⚡ Recent activity
+
+<!-- RECENT:START -->
+| Repository | Description | Language | Last push |
+|---|---|---|---|
+| [luisa-araujo-portfolio](https://github.com/GardViktor/luisa-araujo-portfolio) | Portfolio de fotografia Luisa Araujo — flash, molduras instantâneas, câmera 3D e contato via WhatsApp | JavaScript | today |
+| [polaroid-app](https://github.com/GardViktor/polaroid-app) | App Android que centraliza promoções de filmes Instax Mini 12 e calcula custo e lucro na venda de fotos | HTML | 4 days ago |
+| [parafrase-me](https://github.com/GardViktor/parafrase-me) | API em Spring Boot para organizar anotações de estudo, vinculadas aos livros de origem e a exercícios práticos. | HTML | 2026-09-12 |
+| [op-tcg-ai](https://github.com/GardViktor/op-tcg-ai) | — | Java | 2026-09-08 |
+<!-- RECENT:END -->
+
+<sub>Updated daily by a <a href=".github/scripts/UpdateReadme.java">Java script</a> running on <a href=".github/workflows/update-readme.yml">GitHub Actions</a>.</sub>
+
+<details>
+<summary><b>🇧🇷 Resumo em português</b></summary>
+<br/>
+
+Desenvolvedor **Backend Java** com Spring Boot, vindo de uma trajetória fora do comum: 3 anos em **finanças** (contas a pagar e auditoria fiscal), depois **Analista de Suporte de TI** numa multinacional, e agora desenvolvimento de software. Entendo tanto a regra de negócio que o sistema precisa cumprir quanto a infraestrutura que o mantém no ar.
+
+Projetos em destaque: integração de APIs com IA (Gemini) no **op-tcg-ai**, organização de estudos no **parafrase-me** e um app Android em Kotlin no **polaroid-app**.
+
+**Busco vaga de Desenvolvedor Backend Java Júnior**, remoto ou híbrido. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/edgardvictorcf) ou por [e-mail](mailto:edgardvictorlol@gmail.com).
+
+</details>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=40&color=0:f05138,100:e5289e&section=footer" alt=""/>
