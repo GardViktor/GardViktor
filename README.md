@@ -62,10 +62,7 @@ Layered architecture (Controller → Service → Repository) with DTOs and mappe
 <!-- RECENT:START -->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
-| [op-tcg-ai](https://github.com/GardViktor/op-tcg-ai) | API em Spring Boot que importa cartas de One Piece TCG de uma API pública e usa o Google Gemini para analisar o banco de cartas. | Java | 6 days ago |
-| [parafrase-me](https://github.com/GardViktor/parafrase-me) | API em Spring Boot para organizar anotações de estudo, vinculadas aos livros de origem e a exercícios práticos. | Java | 6 days ago |
-| [polaroid-app](https://github.com/GardViktor/polaroid-app) | App Android que centraliza promoções de filmes Instax Mini 12 e calcula custo e lucro na venda de fotos | Kotlin | 6 days ago |
-| [luisa-araujo-portfolio](https://github.com/GardViktor/luisa-araujo-portfolio) | Portfolio de fotografia Luisa Araujo — flash, molduras instantâneas, câmera 3D e contato via WhatsApp | JavaScript | 6 days ago |
+| [luisa-araujo-portfolio](https://github.com/GardViktor/luisa-araujo-portfolio) | Portfolio de fotografia Luisa Araujo — flash, molduras instantâneas, câmera 3D e contato via WhatsApp | JavaScript | today |
 <!-- RECENT:END -->
 
 <sub>Updated daily by a <a href=".github/scripts/UpdateReadme.java">Java script</a> running on <a href=".github/workflows/update-readme.yml">GitHub Actions</a>.</sub>
