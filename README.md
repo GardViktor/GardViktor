@@ -62,8 +62,8 @@ Layered architecture (Controller → Service → Repository) with DTOs and mappe
 <!-- RECENT:START -->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
-| [nanoGPT](https://github.com/GardViktor/nanoGPT) | Projeto de criação de um modelo nano de GPT, com base no projeto de Andrej Karpathy, tendo William Shakespeare como dataset base. | Python | today |
-| [luisa-araujo-portfolio](https://github.com/GardViktor/luisa-araujo-portfolio) | Portfolio de fotografia Luisa Araujo — flash, molduras instantâneas, câmera 3D e contato via WhatsApp | JavaScript | 16 days ago |
+| [nanoGPT](https://github.com/GardViktor/nanoGPT) | Projeto de criação de um modelo nano de GPT, com base no projeto de Andrej Karpathy, tendo William Shakespeare como dataset base. | Python | yesterday |
+| [luisa-araujo-portfolio](https://github.com/GardViktor/luisa-araujo-portfolio) | Portfolio de fotografia Luisa Araujo — flash, molduras instantâneas, câmera 3D e contato via WhatsApp | JavaScript | 17 days ago |
 <!-- RECENT:END -->
 
 <sub>Updated daily by a <a href=".github/scripts/UpdateReadme.java">Java script</a> running on <a href=".github/workflows/update-readme.yml">GitHub Actions</a>.</sub>
